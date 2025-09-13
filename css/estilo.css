@@ -1,0 +1,74 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    flex-direction: column; /* This is the key change */
+}
+
+form, ul {
+    background-color: #fff;
+    padding: 20px 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    margin: 10px;
+}
+
+h2 {
+    color: #6354bb;
+    margin-bottom: 20px;
+}
+
+input[type="text"],
+input[type="number"] {
+    width: calc(100% - 22px);
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+button[type="submit"] {
+    background-color: #6354bb;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+    width: 100%;
+    margin-top: 10px;
+}
+
+button[type="submit"]:hover {
+    background-color: #da190b;
+}
+
+/* Specific styling for the back button to differentiate it */
+form:last-of-type button[type="submit"] {
+    background-color: #6354bb;
+    margin-top: 20px;
+}
+
+form:last-of-type button[type="submit"]:hover {
+    background-color: #da190b;
+}
+
+/* Styling for the initial page with two buttons */
+body > form {
+    display: block;
+    max-width: 300px;
+}
+
+body > form > button {
+    margin-top: 20px;
+}
